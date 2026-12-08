@@ -20,7 +20,7 @@ The notebooks use pandas, NumPy, Matplotlib, Seaborn, SciPy, Statsmodels, and sc
 Clone the repository and enter its directory:
 
 ```bash
-git clone <repository-url>
+git clone repository-url>](https://github.com/brian-mokaya/Data-Mining-Assignment.git
 cd Data-Mining-Assignment
 ```
 
